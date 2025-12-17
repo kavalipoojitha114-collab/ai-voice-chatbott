@@ -1,0 +1,24 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": ["hi", "hello", "hey", "good morning", "good evening"],
+      "responses": ["Hello!", "Hi there!", "Hey 👋"]
+    },
+    {
+      "tag": "wellbeing",
+      "patterns": [
+        "how are you",
+        "how are you doing",
+        "are you fine",
+        "what's up"
+      ],
+      "responses": ["I'm doing great 😄", "All good 😊"]
+    },
+    {
+      "tag": "bye",
+      "patterns": ["bye", "goodbye", "see you", "talk later"],
+      "responses": ["Bye 👋", "See you soon 😊"]
+    }
+  ]
+}
